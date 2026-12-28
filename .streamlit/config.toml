@@ -1,10 +1,20 @@
 [browser]
 gatherUsageStats = false
+[client]
+toolbarMode = "minimal"
 [theme]
-primaryColor = "#247e86"
-backgroundColor = "#f5f8fb"
-secondaryBackgroundColor = "#e8f0f1"
-textColor = "#163c48"
+base = "light"
+primaryColor = "#08786D"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172D40"
+borderColor = "#DCE4EA"
+showWidgetBorder = true
 font = "sans serif"
+[theme.sidebar]
+backgroundColor = "#102A39"
+secondaryBackgroundColor = "#204254"
+textColor = "#ECF5F7"
+primaryColor = "#72E4CE"
 [server]
 maxUploadSize = 25
