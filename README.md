@@ -10,7 +10,9 @@ A working, local-first **fictional consultation** workflow: audio/text → evide
 
 ## Run on Windows 10/11
 
-Install Python 3.12 and Git, then run in PowerShell:
+Install Python 3.12 and double-click **Start-ACI.cmd** in the extracted project folder. Allow time for the first dependency installation while online. Keep the terminal open during the demo. Open http://127.0.0.1:8501 if the browser does not open automatically. Press Ctrl+C in the terminal to stop.
+
+For manual installation with Git, run in PowerShell:
 
 ```powershell
 git clone https://github.com/Mr-MarcelluS/ambient-clinical-intelligence.git
@@ -39,6 +41,14 @@ python -m uvicorn backend.api:app --host 127.0.0.1 --port 8001
 ```
 
 Use the virtual environment's Python (Windows: `.venv\Scripts\python.exe`; POSIX: `.venv/bin/python`) for all commands. API docs: http://127.0.0.1:8001/docs. Streamlit calls shared services directly and does not require the API server.
+
+## Two-minute classroom demo
+
+1. From **Dashboard**, select **New consultation**, confirm the example is fictional and click **Generate documentation**. Use the default text mode and extractive provider for an offline demo after installation.
+2. Click **Inspect findings**. Select *fever* and show how the highlighted source supports a negative finding. Compare it with *headache*.
+3. Click **Open SOAP note**. Point out the patient history, objective temperature, possible assessment and follow-up plan. Keep the draft unchanged for this walkthrough.
+4. Click **Review saved note**, check the full note and any warnings, enter a fictional reviewer name and acknowledge review. Click **Approve this version** and then **Export note**. Open the downloaded PDF.
+5. Return to **Dashboard** to show the approved status. Rehearse once before presenting. Each run adds a local consultation.
 
 ## Demonstration
 
